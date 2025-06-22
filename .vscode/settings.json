@@ -1,0 +1,6 @@
+{
+    "workbench.editor.autoLockGroups": {
+        "imagePreview.previewEditor": true,
+        "workbench.editorinputs.searchEditorInput": true
+    }
+}
