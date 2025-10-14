@@ -2,7 +2,7 @@ public class Pattern7
 {
     public static void main(String arg[])
     {
-        int j,n=20;
+        int j,n=5;
         for(int i=0;i<n;i++)
         {
             for(j=n-i;j>0;j--)
