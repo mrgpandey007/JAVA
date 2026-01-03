@@ -1,5 +1,4 @@
 package Sorting;
-
 public class QuickSort
 {
     public static int partition(int ar[],int s,int e)
